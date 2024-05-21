@@ -4,7 +4,7 @@ from tkinter import ttk
 import csv
 import json
 from time import sleep
-from mail import mock_send_email
+from mail import send_email
 
 from template import body_and_email
 
@@ -90,7 +90,7 @@ class Gui:
 				continue
 
 			try:
-				mock_send_email({
+				send_email({
 					"host": self.settings['smtp']['host'],
 					"port": self.settings['smtp']['port'],
 					"username": self.settings['smtp']['username'],
